@@ -36,9 +36,13 @@ My work revolves around creating interfaces that developers love working with an
 
 ## 📫 Let’s Connect
 
+<div align="center">
+
 | 🌐 Website | 💼 LinkedIn | ⚫️ Instagram | 🐙 GitHub | 📧 Email |
 | :----------: | :--------: | :--------: | :-------: | :------: |
 | [Portfolio](https://ali-ahmad-khan.netlify.app) | [Connect](https://www.linkedin.com/in/ali-ahmad-khan-005415340) | [@aliahmadk](https://www.instagram.com/the_history_buff._) | [@AliAhmad1101](https://github.com/AliAhmad1101) | [contact@me](mailto:ali.ahmad.khan2112@gmail.com) |
+
+</div>
 
 ---
 
