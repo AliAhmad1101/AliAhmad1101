@@ -6,9 +6,6 @@
 
 <br>
 
-*"Design isn't decoration.*  
-*It's how software communicates."*
-
 </div>
 
 ---
@@ -16,11 +13,11 @@
 
 # 💎 About Me
 
-I'm a **Computer Science student** passionate about creating software that balances **beautiful design**, **clean engineering**, and **great developer experience**.
+**Computer Science student** creating software balancing **beautiful design**, **engineering**, and **great developer experience**.
 
-Rather than building countless repositories, I focus on crafting products that feel polished, intuitive, and enjoyable to use. Every project I publish reflects my belief that software should solve problems without sacrificing simplicity or aesthetics.
+Instead of building countless repositories, focus on crafting products that feel polished, intuitive, and enjoyable to use. 
 
-My work revolves around creating interfaces that developers love working with and users enjoy interacting with.
+My work revolves around creating interfaces that developers will love working with and users enjoy interacting with.
 
 ---
 
@@ -49,7 +46,8 @@ My work revolves around creating interfaces that developers love working with an
 
 <div align="center">
 
-### **Design beautifully. Build confidently.**
+*"Design isn't decoration.*  
+*It's how software communicates."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:60A5FA&height=140&section=footer"/>
 
