@@ -18,7 +18,6 @@ Instead of building countless repositories, focus on crafting products that feel
 My work revolves around creating interfaces that developers will love working with and users enjoy interacting with.
 
 ---
-
 ## 🦅 Featured Products
 
 - **[Griffin CSS](https://griffin-css.netlify.app)**  
@@ -29,7 +28,6 @@ My work revolves around creating interfaces that developers will love working wi
   A lightweight, framework-independent JavaScript library featuring reusable UI components, animations and interactive effects for web development.
 
 ---
-
 ## 📫 Let’s Connect
 
 <div align="center">
