@@ -23,8 +23,8 @@ My work revolves around creating interfaces that developers will love working wi
 
 - **[Griffin CSS](https://griffin-css.netlify.app)**  
   A CSS framework with 130+ components, dark mode, responsive grid, and beautiful design tokens. Drop in one line and start building.
-- **[Compose](https://github.com/FunLogic-Studios/Compose)**  
-  A focused desktop design toolkit for creating color palettes, typography systems, wireframes, and user flows.
+- **[Stardust and Space](https://github.com/Stardust-and-Space)**  
+  An open source public initiative combining astronomy, cosmology and space science research with computer science projects and tools to provide a wide range of tools for amateur professionals and open new paths for beginner learners, hobbyists and enthusiasts. 
 - **[KINEX.js](https://github.com/KINEX-js/KINEX.js)**  
   A lightweight, framework-independent JavaScript library featuring reusable UI components, animations and interactive effects for web development.
 
