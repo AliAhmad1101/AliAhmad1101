@@ -48,5 +48,4 @@ My work revolves around creating interfaces that developers will love working wi
 *It's how software communicates."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:60A5FA&height=140&section=footer"/>
-
 </div>
